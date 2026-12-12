@@ -270,3 +270,7 @@ src/
 public/        the web UI (no build step)
 test/  scripts/
 ```
+
+## License
+
+[MIT](LICENSE)
